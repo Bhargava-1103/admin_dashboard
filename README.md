@@ -5,7 +5,7 @@ This project provides authentication, user management, analytics overview, and i
 
 ---
 
-## ✨ Features
+## Features
 
 * Secure Login & Authentication
 * Admin and User Role Management
@@ -16,7 +16,7 @@ This project provides authentication, user management, analytics overview, and i
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Frontend**
 
@@ -36,7 +36,7 @@ This project provides authentication, user management, analytics overview, and i
 
 ---
 
-## 👤 Demo Credentials
+## Demo Credentials
 
 ### Admin Account
 
@@ -50,7 +50,7 @@ Password: user123
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 ### 1️⃣ Clone Repository
 
@@ -89,7 +89,7 @@ http://localhost:4200
 
 ---
 
-## 📊 Modules Included
+## Modules Included
 
 * Dashboard Overview
 * Analytics Page
@@ -98,7 +98,7 @@ http://localhost:4200
 
 ---
 
-## 🎯 Project Purpose
+##  Project Purpose
 
 This project was developed as part of academic work to demonstrate full-stack development skills, UI design customization, and integration with cloud databases using MongoDB Atlas.
 
@@ -112,6 +112,6 @@ This project was developed as part of academic work to demonstrate full-stack de
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 Developed as a Full-Stack MEAN Project.
